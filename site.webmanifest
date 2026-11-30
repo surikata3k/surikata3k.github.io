@@ -1,0 +1,14 @@
+{
+  "name": "Surikata3K",
+  "short_name": "Surikata3K",
+  "description": "Core IT concepts, explained step by step: notes, video tutorials and free web apps.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "browser",
+  "background_color": "#FBFBF9",
+  "theme_color": "#FBFBF9",
+  "icons": [
+    { "src": "/img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/img/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

@@ -13,7 +13,9 @@ Source of **[surikata3k.com](https://surikata3k.com)**, the home page for my pro
 ## Repository layout
 
 ```
-index.html     home page (HTML with inline CSS)
+index.html     home page
+css/site.css   shared styles for every page (light and dark mode)
+fonts/         self-hosted fonts, latin subset (SIL OFL 1.1)
 projects/      page listing my published projects
 apps/          redirects from the old /apps/... URLs to apps.surikata3k.com
 web-apps/      redirects from the original /web-apps/... URLs to apps.surikata3k.com
@@ -21,6 +23,7 @@ web-apps/      redirects from the original /web-apps/... URLs to apps.surikata3k
 robots.txt     instructions for search engines
 sitemap.xml    sitemap for Google and Bing
 img/           logo, favicon, icons and social images (og-image.png and og/ditsmagics*.png)
+site.webmanifest  web app manifest (name, icons, colours)
 CNAME          custom domain for GitHub Pages (surikata3k.com)
 ```
 
